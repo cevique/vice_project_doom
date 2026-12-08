@@ -4,7 +4,11 @@
 
 ---
 
+<div align="center">
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=900&pause=1000&color=D4AF37&center=true&vCenter=true&width=435&lines=VICE+Project+Doom;SFML+and+Cpp;BATTLER+PARRI+HASSU;Programming+Fundamentals" alt="Typing SVG" /></a>
+
+</div>
 
 ## Table of Contents
 
